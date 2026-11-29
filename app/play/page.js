@@ -1357,7 +1357,7 @@ const copyToClipboard = async (text) => {
             <span className="bg-purple-500 text-white text-xs font-bold px-2 py-0.5 rounded">WED 12/2</span>
             <span className="font-semibold text-purple-800 text-sm">Fritter</span>
           </div>
-          <span className="text-lg">🍤</span>
+          <span className="text-lg">🍎</span>
         </div>
         
         <div className="flex items-center justify-between bg-gradient-to-r from-amber-100 to-yellow-100 rounded-lg p-2 border-2 border-amber-300">

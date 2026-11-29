@@ -5820,7 +5820,7 @@ const puzzles = [
       { word: "SWEET", hint: "Dusted with sugar", revealedIndex: 0 },
       { word: "SAVORY", hint: "Corn or shrimp variety, not sugary", revealedIndex: 4 },
     ],
-    funFact: "Portuguese sailors brought a vegetable-and-shrimp deep-frying technique to Japan in the 16th century, which eventually evolved into modern tempura. 🍤",
+    funFact: "Portuguese sailors brought a vegetable-and-shrimp deep-frying technique to Japan in the 16th century, which eventually evolved into modern tempura. 🍎",
   },
 
   // =============================================

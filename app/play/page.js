@@ -1349,64 +1349,64 @@ const copyToClipboard = async (text) => {
         <h2 className="text-xl font-bold text-amber-800" style={{fontFamily: 'Georgia, serif'}}>
           This Week's Schedule
         </h2>
-        <p className="text-purple-600 font-semibold text-sm">December 6 - December 13</p>
+        <p className="text-purple-600 font-semibold text-sm">December 13 - December 19</p>
       </div>
       
       <div className="space-y-1.5 mb-3">
         <div className="flex items-center justify-between bg-gradient-to-r from-amber-100 to-yellow-100 rounded-lg p-2 border-2 border-amber-300">
           <div className="flex items-center gap-2">
-            <span className="bg-amber-500 text-white text-xs font-bold px-2 py-0.5 rounded">SUN 12/6</span>
-            <span className="font-semibold text-amber-800 text-sm">Microwave</span>
+            <span className="bg-amber-500 text-white text-xs font-bold px-2 py-0.5 rounded">SUN 12/13</span>
+            <span className="font-semibold text-amber-800 text-sm">Violin</span>
           </div>
-          <span className="text-lg">🍿</span>
+          <span className="text-lg">🎻</span>
         </div>
         
         <div className="flex items-center justify-between bg-gradient-to-r from-purple-100 to-violet-100 rounded-lg p-2 border-2 border-purple-300">
           <div className="flex items-center gap-2">
-            <span className="bg-purple-500 text-white text-xs font-bold px-2 py-0.5 rounded">MON 12/7</span>
-            <span className="font-semibold text-purple-800 text-sm">Letter Writing</span>
+            <span className="bg-purple-500 text-white text-xs font-bold px-2 py-0.5 rounded">MON 12/14</span>
+            <span className="font-semibold text-purple-800 text-sm">Alabama</span>
           </div>
-          <span className="text-lg">📬 </span>
+          <span className="text-lg">🚀</span>
         </div>
         
         <div className="flex items-center justify-between bg-gradient-to-r from-amber-100 to-yellow-100 rounded-lg p-2 border-2 border-amber-300">
           <div className="flex items-center gap-2">
-            <span className="bg-amber-500 text-white text-xs font-bold px-2 py-0.5 rounded">TUES 12/8</span>
-            <span className="font-semibold text-amber-800 text-sm">Time Travel</span>
+            <span className="bg-amber-500 text-white text-xs font-bold px-2 py-0.5 rounded">TUES 12/15</span>
+            <span className="font-semibold text-amber-800 text-sm">Cat Herding</span>
           </div>
-          <span className="text-lg">⏳</span>
+          <span className="text-lg">🐈</span>
         </div>
         
         <div className="flex items-center justify-between bg-gradient-to-r from-purple-100 to-violet-100 rounded-lg p-2 border-2 border-purple-300">
           <div className="flex items-center gap-2">
-            <span className="bg-purple-500 text-white text-xs font-bold px-2 py-0.5 rounded">WED 12/9</span>
-            <span className="font-semibold text-purple-800 text-sm">Pastry</span>
+            <span className="bg-purple-500 text-white text-xs font-bold px-2 py-0.5 rounded">WED 12/16</span>
+            <span className="font-semibold text-purple-800 text-sm">Chocolate Covered</span>
           </div>
-          <span className="text-lg">🥐</span>
+          <span className="text-lg">🍫</span>
         </div>
         
         <div className="flex items-center justify-between bg-gradient-to-r from-amber-100 to-yellow-100 rounded-lg p-2 border-2 border-amber-300">
           <div className="flex items-center gap-2">
-            <span className="bg-amber-500 text-white text-xs font-bold px-2 py-0.5 rounded">THURS 12/10</span>
-            <span className="font-semibold text-amber-800 text-sm">Nobel Prize</span>
+            <span className="bg-amber-500 text-white text-xs font-bold px-2 py-0.5 rounded">THURS 12/17</span>
+            <span className="font-semibold text-amber-800 text-sm">Maple Syrup</span>
           </div>
-          <span className="text-lg">🏆</span>
+          <span className="text-lg">🍁</span>
         </div>
         
         <div className="flex items-center justify-between bg-gradient-to-r from-purple-100 to-violet-100 rounded-lg p-2 border-2 border-purple-300">
           <div className="flex items-center gap-2">
-            <span className="bg-purple-500 text-white text-xs font-bold px-2 py-0.5 rounded">FRI 12/11</span>
-            <span className="font-semibold text-purple-800 text-sm">Mountains</span>
+            <span className="bg-purple-500 text-white text-xs font-bold px-2 py-0.5 rounded">FRI 12/18</span>
+            <span className="font-semibold text-purple-800 text-sm">How the Grinch Stole Christmas</span>
           </div>
-          <span className="text-lg">⛰️</span>
+          <span className="text-lg">🎄</span>
         </div>
         
         <div className="flex items-center justify-between bg-gradient-to-r from-amber-100 to-yellow-100 rounded-lg p-2 border-2 border-amber-300">
           <div className="flex items-center gap-2">
-            <span className="bg-amber-500 text-white text-xs font-bold px-2 py-0.5 rounded">SAT 12/12</span>
-            <span className="font-semibold text-amber-800 text-sm">Gingerbread</span>
+            <span className="bg-amber-500 text-white text-xs font-bold px-2 py-0.5 rounded">SAT 12/19</span>
+            <span className="font-semibold text-amber-800 text-sm">Evergreen</span>
           </div>
-          <span className="text-lg">🍪</span>
+          <span className="text-lg">🌲</span>
         </div>
       </div>
       

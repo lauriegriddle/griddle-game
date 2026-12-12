@@ -5998,6 +5998,262 @@ const puzzles = [
     ],
     funFact: "A standard violin is crafted from roughly 70 pieces of wood, and a bow typically holds 150 to 200 strands of horsehair. 🎻",
   },
+
+    // =============================================
+  // INDEX 379 - Shows December 14, 2026 at 7 PM
+  // =============================================
+  {
+    category: "Alabama",
+    puzzleNumber: 459,
+    words: [
+      { word: "ROLL", hint: "Roll Tide ___", revealedIndex: 0 },
+      { word: "DIXIE", hint: "Heart of ___", revealedIndex: 2 },
+      { word: "WEEVIL", hint: "Boll ___, the cotton pest honored with a monument", revealedIndex: 3 },
+      { word: "HOLIDAY", hint: "Alabama was the first U.S. state to declare Christmas a ___ in 1836", revealedIndex: 0 },
+      { word: "BALLPARK", hint: "Oldest professional baseball ___ in the U.S.", revealedIndex: 4 },
+    ],
+    funFact: "Huntsville played a central role in space exploration, including the development of the Saturn V rocket. 🚀",
+  },
+
+  // =============================================
+  // INDEX 380 - Shows December 15, 2026 at 7 PM
+  // =============================================
+  {
+    category: "Cat Herding",
+    puzzleNumber: 460,
+    words: [
+      { word: "WILD", hint: "Untamed and unpredictable", revealedIndex: 0 },
+      { word: "CHAOS", hint: "Total disorder", revealedIndex: 2 },
+      { word: "CORRAL", hint: "Gather into one place", revealedIndex: 3 },
+      { word: "WRANGLE", hint: "Round up with effort", revealedIndex: 0 },
+      { word: "UNTANGLE", hint: "Sort out a big mess", revealedIndex: 4 },
+    ],
+    funFact: "National Cat Herders Day honors anyone who manages chaotic schedules, wild pets, or uncooperative groups with patience and humor. 🐈",
+  },
+
+  // =============================================
+  // INDEX 381 - Shows December 16, 2026 at 7 PM
+  // =============================================
+  {
+    category: "Chocolate Covered",
+    puzzleNumber: 461,
+    words: [
+      { word: "NUTS", hint: "Peanuts or almonds in a chocolate coat", revealedIndex: 0 },
+      { word: "FRUIT", hint: "Strawberries and raisins get dipped", revealedIndex: 2 },
+      { word: "BONBON", hint: "Bite-sized filled candy", revealedIndex: 3 },
+      { word: "TRUFFLE", hint: "Rich, round ganache treat", revealedIndex: 0 },
+      { word: "CARAMELS", hint: "Gooey candies often dipped in chocolate", revealedIndex: 4 },
+    ],
+    funFact: "Chocolate-covered peanuts became a classic movie theater snack, with Goobers introduced in the U.S. in 1925. 🍫",
+  },
+
+  // =============================================
+  // INDEX 382 - Shows December 17, 2026 at 7 PM
+  // =============================================
+  {
+    category: "Maple Syrup",
+    puzzleNumber: 462,
+    words: [
+      { word: "SAP", hint: "Liquid collected from the tree", revealedIndex: 0 },
+      { word: "TREE", hint: "Where syrup begins", revealedIndex: 2 },
+      { word: "AMBER", hint: "Golden-brown syrup color", revealedIndex: 3 },
+      { word: "SPIGOT", hint: "Tap inserted into the trunk", revealedIndex: 0 },
+      { word: "CENTURY", hint: "How long a healthy tree can yield sap", revealedIndex: 4 },
+    ],
+    funFact: "A sugar maple typically needs to be around 40 to 45 years old before it is tapped, and a healthy tree can yield sap for roughly a century. 🍁",
+  },
+
+  // =============================================
+  // INDEX 383 - Shows December 18, 2026 at 7 PM
+  // =============================================
+  {
+    category: "How the Grinch Stole Christmas",
+    puzzleNumber: 463,
+    words: [
+      { word: "MAX", hint: "The Grinch's loyal dog", revealedIndex: 0 },
+      { word: "MEAN", hint: "Mr. Grinch is a ___ one", revealedIndex: 2 },
+      { word: "CINDY", hint: "___ Lou Who, the little girl who met the Grinch", revealedIndex: 3 },
+      { word: "WHOVILLE", hint: "Home of the Whos down in the valley", revealedIndex: 0 },
+      { word: "ENTIRELY", hint: "Loathe ___", revealedIndex: 4 },
+    ],
+    funFact: "In the 1957 book, the Grinch was black and white with pink eyes. Director Chuck Jones made him green in the 1966 TV special after repeatedly getting green rental cars in California. 🎄",
+  },
+
+  // =============================================
+  // INDEX 384 - Shows December 19, 2026 at 7 PM
+  // =============================================
+  {
+    category: "Evergreen",
+    puzzleNumber: 464,
+    words: [
+      { word: "FIR", hint: "Popular Christmas tree with soft needles", revealedIndex: 0 },
+      { word: "PINE", hint: "Needled tree with cones", revealedIndex: 2 },
+      { word: "CEDAR", hint: "Fragrant wood used for chests", revealedIndex: 3 },
+      { word: "SPRUCE", hint: "Tall conifer often found in forests", revealedIndex: 0 },
+      { word: "CYPRESS", hint: "Evergreen common in swamps and landscapes", revealedIndex: 4 },
+    ],
+    funFact: "Evergreens don't keep the exact same needles forever; they shed older ones gradually year-round while growing new ones, keeping them green through every season. 🌲",
+  },
+
+  // =============================================
+  // INDEX 385 - Shows December 20, 2026 at 7 PM
+  // =============================================
+  {
+    category: "Go Caroling",
+    puzzleNumber: 465,
+    words: [
+      { word: "NOEL", hint: "French word for Christmas", revealedIndex: 0 },
+      { word: "GROUP", hint: "Friends gathered to sing together", revealedIndex: 2 },
+      { word: "SPREAD", hint: "___ holiday cheer", revealedIndex: 3 },
+      { word: "FESTIVE", hint: "Joyful and holiday-ready", revealedIndex: 0 },
+      { word: "YULETIDE", hint: "Old-fashioned word for the Christmas season", revealedIndex: 4 },
+    ],
+    funFact: "Noel is a French word for Christmas that frequently appears in traditional carol lyrics and titles. 🔔",
+  },
+
+  // =============================================
+  // INDEX 386 - Shows December 21, 2026 at 7 PM
+  // =============================================
+  {
+    category: "Winter Solstice",
+    puzzleNumber: 466,
+    words: [
+      { word: "TILT", hint: "Earth's axial ___, which causes the seasons", revealedIndex: 0 },
+      { word: "STONE", hint: "___henge was built with alignments to the solstice sun", revealedIndex: 2 },
+      { word: "SHADOW", hint: "Cast long across the ground at noon", revealedIndex: 3 },
+      { word: "LONGEST", hint: "Shortest day and the ___ night of the year", revealedIndex: 0 },
+      { word: "DROPPING", hint: "Temperatures keep doing this as summer and fall warmth fades", revealedIndex: 4 },
+    ],
+    funFact: "Because the sun sits at its lowest midday point in the sky, it casts the longest noontime shadows of the year. ❄️",
+  },
+
+  // =============================================
+  // INDEX 387 - Shows December 22, 2026 at 7 PM
+  // =============================================
+  {
+    category: "The Chipmunk Song",
+    puzzleNumber: 467,
+    words: [
+      { word: "HIT", hint: "A chart-topping success", revealedIndex: 0 },
+      { word: "LATE", hint: "Christmas, don't be ___", revealedIndex: 2 },
+      { word: "SIMON", hint: "The chipmunk who wears glasses", revealedIndex: 3 },
+      { word: "ALVIN", hint: "The mischievous chipmunk in the red sweater", revealedIndex: 0 },
+      { word: "THEODORE", hint: "The sweet, chubby chipmunk", revealedIndex: 4 },
+    ],
+    funFact: "'The Chipmunk Song (Christmas Don't Be Late)' by Alvin and the Chipmunks reached #1 on the Billboard Hot 100 in 1958. 🐿️",
+  },
+
+  // =============================================
+  // INDEX 388 - Shows December 23, 2026 at 7 PM
+  // =============================================
+  {
+    category: "'Twas the Night Before Christmas",
+    puzzleNumber: 468,
+    words: [
+      { word: "POEM", hint: "Verses with rhythm and rhyme", revealedIndex: 0 },
+      { word: "VISIT", hint: "A ___ from St. Nicholas", revealedIndex: 2 },
+      { word: "FLYING", hint: "Soaring through the sky", revealedIndex: 3 },
+      { word: "REINDEER", hint: "Eight tiny ones pull the sleigh", revealedIndex: 0 },
+      { word: "NICHOLAS", hint: "The jolly saint in the poem's title", revealedIndex: 4 },
+    ],
+    funFact: "On December 23, 1823, the poem 'A Visit from St. Nicholas' was published anonymously in a New York newspaper, forever shaping modern images of Santa Claus and his flying reindeer. 🎅",
+  },
+
+  // =============================================
+  // INDEX 389 - Shows December 24, 2026 at 7 PM
+  // =============================================
+  {
+    category: "Christmas Eve",
+    puzzleNumber: 469,
+    words: [
+      { word: "ELF", hint: "Toymaking helper at the North Pole", revealedIndex: 0 },
+      { word: "TREE", hint: "Decorated evergreen in the living room", revealedIndex: 2 },
+      { word: "MAGIC", hint: "Enchantment in the air tonight", revealedIndex: 3 },
+      { word: "SLEIGH", hint: "Santa's ride", revealedIndex: 0 },
+      { word: "CHIMNEY", hint: "Santa's entrance", revealedIndex: 4 },
+    ],
+    funFact: "A common holiday calculation estimates Santa would need to visit about 822 homes per second, traveling roughly 650 miles per second, to make his rounds on Christmas Eve. 🛷",
+  },
+
+  // =============================================
+  // INDEX 390 - Shows December 25, 2026 at 7 PM
+  // =============================================
+  {
+    category: "Christmas Day",
+    puzzleNumber: 470,
+    words: [
+      { word: "FUN", hint: "Joyful good times", revealedIndex: 0 },
+      { word: "FOOD", hint: "Holiday meals and treats", revealedIndex: 2 },
+      { word: "FEAST", hint: "A big celebratory meal", revealedIndex: 3 },
+      { word: "COOKIE", hint: "Left out for Santa", revealedIndex: 0 },
+      { word: "SPECIAL", hint: "Not ordinary, a day to remember", revealedIndex: 4 },
+    ],
+    funFact: "Before electric lights were introduced in 1882, people decorated trees with candles, popcorn, and fruit. 🎁",
+  },
+
+  // =============================================
+  // INDEX 391 - Shows December 26, 2026 at 7 PM
+  // =============================================
+  {
+    category: "Candy Cane",
+    puzzleNumber: 471,
+    words: [
+      { word: "RED", hint: "Stripe color that pairs with white", revealedIndex: 0 },
+      { word: "MINT", hint: "Peppermint flavor", revealedIndex: 2 },
+      { word: "WHITE", hint: "Original plain color", revealedIndex: 3 },
+      { word: "SUGARY", hint: "Very sweet", revealedIndex: 0 },
+      { word: "REFRESH", hint: "What minty flavor does for your breath", revealedIndex: 4 },
+    ],
+    funFact: "Candy canes started out as plain, straight white sugar sticks, and legend says a German choirmaster bent them into shepherd's crooks around 1670 to keep fidgety kids quiet during long church services. 🍬",
+  },
+
+  // =============================================
+  // INDEX 392 - Shows December 27, 2026 at 7 PM
+  // =============================================
+  {
+    category: "Cut-Out Snowflakes",
+    puzzleNumber: 472,
+    words: [
+      { word: "FOLD", hint: "Crease the paper over and over", revealedIndex: 0 },
+      { word: "PAPER", hint: "What you snip into a snowflake", revealedIndex: 2 },
+      { word: "SQUARE", hint: "Shape you start with before folding", revealedIndex: 3 },
+      { word: "ORIGAMI", hint: "Japanese art of paper folding", revealedIndex: 0 },
+      { word: "CRYSTALS", hint: "What real snowflakes are made of", revealedIndex: 4 },
+    ],
+    funFact: "Real snowflakes typically form with six-sided hexagonal symmetry, which is why paper snowflakes are folded to create matching sides. ✂️",
+  },
+
+  // =============================================
+  // INDEX 393 - Shows December 28, 2026 at 7 PM
+  // =============================================
+  {
+    category: "Card Playing",
+    puzzleNumber: 473,
+    words: [
+      { word: "SUIT", hint: "Hearts, spades, clubs, or diamonds", revealedIndex: 0 },
+      { word: "TRICK", hint: "A round won in bridge or spades", revealedIndex: 2 },
+      { word: "DEALER", hint: "Person who hands out the cards", revealedIndex: 3 },
+      { word: "SHUFFLE", hint: "Mix up the deck", revealedIndex: 0 },
+      { word: "OVERHAND", hint: "A common style of shuffle", revealedIndex: 4 },
+    ],
+    funFact: "A standard 52-card deck mirrors a calendar year in popular lore: 52 cards for 52 weeks, 4 suits for 4 seasons, 13 ranks per suit for 13 weeks per season, and 12 court cards for 12 months. 🃏",
+  },
+
+  // =============================================
+  // INDEX 394 - Shows December 29, 2026 at 7 PM
+  // =============================================
+  {
+    category: "Tick Tock Day",
+    puzzleNumber: 474,
+    words: [
+      { word: "END", hint: "Where the year is headed", revealedIndex: 0 },
+      { word: "YEAR", hint: "Twelve months, almost over", revealedIndex: 2 },
+      { word: "TASKS", hint: "Items on your to-do list", revealedIndex: 3 },
+      { word: "FINISH", hint: "Wrap up before December 31", revealedIndex: 0 },
+      { word: "DEADLINE", hint: "The date something must be done", revealedIndex: 4 },
+    ],
+    funFact: "There are just two days, 172,800 seconds, left in the year. Observances often highlight wrapping up charitable donations, using remaining Flexible Savings Account funds, and checking off personal goals before December 31. ⏰",
+  },
 ];
 
 // ===========================================

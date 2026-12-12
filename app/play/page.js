@@ -1576,6 +1576,18 @@ const copyToClipboard = async (text) => {
       </div>
 
       <div className="space-y-2">
+       {/* Book */}
+<button
+  onClick={() => { setShowGameModal(false); setShowBookModal(true); }}
+  className="w-full flex items-center gap-3 bg-gradient-to-r from-amber-100 to-yellow-100 rounded-xl p-3 border-2 border-amber-300 hover:border-amber-500 hover:shadow-md transition-all"
+>
+  <img src="/book-cover.jpg" alt="" className="w-8 h-11 object-cover rounded shadow-sm border border-amber-300 flex-shrink-0" />
+  <div className="text-left">
+    <p className="font-bold text-amber-800 text-sm">From Awakening to Abundance</p>
+    <p className="text-amber-600 text-xs">Kindle just $1.99 on Amazon</p>
+  </div>
+</button>
+
         {/* Music Toggle */}
         <button
           onClick={() => { toggleMusic(); }}
@@ -1613,17 +1625,6 @@ const copyToClipboard = async (text) => {
           </div>
         </button>
 
-{/* Book */}
-<button
-  onClick={() => { setShowGameModal(false); setShowBookModal(true); }}
-  className="w-full flex items-center gap-3 bg-gradient-to-r from-amber-100 to-yellow-100 rounded-xl p-3 border-2 border-amber-300 hover:border-amber-500 hover:shadow-md transition-all"
->
-  <span className="text-2xl">📖</span>
-  <div className="text-left">
-    <p className="font-bold text-amber-800 text-sm">From Awakening to Abundance</p>
-    <p className="text-amber-600 text-xs">Kindle just $1.99 on Amazon</p>
-  </div>
-</button>
 
         {/* Scrapbook */}
 <button

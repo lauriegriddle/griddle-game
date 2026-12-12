@@ -48,6 +48,7 @@ const PancakeWordGame = () => {
   const [showLaunchModal, setShowLaunchModal] = useState(false);
   const [showScheduleModal, setShowScheduleModal] = useState(false);
   const [showFamilyModal, setShowFamilyModal] = useState(false);
+  const [showBookModal, setShowBookModal] = useState(false);
   const [showBookmarkPrompt, setShowBookmarkPrompt] = useState(false);
   const [showHowToPlayModal, setShowHowToPlayModal] = useState(false);
   const [showWelcomeModal, setShowWelcomeModal] = useState(false);
@@ -127,6 +128,30 @@ const [showGameModal, setShowGameModal] = useState(false);
       return () => clearInterval(interval);
     }
   }, [allComplete]);
+
+      // Book pop-up: once per day after completing the puzzle, Dec 30 - Jan 3
+  const getTodayKey = () => {
+    const n = new Date();
+    return `${n.getFullYear()}-${String(n.getMonth() + 1).padStart(2, '0')}-${String(n.getDate()).padStart(2, '0')}`;
+  };
+
+  useEffect(() => {
+    if (!allComplete) return;
+    try {
+      const today = getTodayKey();
+      const START = '2026-12-12';
+      const END = '2027-01-03';
+      if (today < START || today > END) return;
+      if (localStorage.getItem('griddleBookPopupLastShown') === today) return;
+    } catch (e) { return; }
+    const t = setTimeout(() => setShowBookModal(true), 2500);
+    return () => clearTimeout(t);
+  }, [allComplete]);
+
+  const closeBookModal = () => {
+    setShowBookModal(false);
+    try { localStorage.setItem('griddleBookPopupLastShown', getTodayKey()); } catch (e) {}
+  };
 
   // Load music preference from localStorage after mount
 useEffect(() => {
@@ -1482,7 +1507,55 @@ const copyToClipboard = async (text) => {
     </div>
   </div>
 )}
+{showBookModal && (
+  <div className="fixed inset-0 flex items-center justify-center z-50 p-4" style={{backgroundColor: 'rgba(120, 60, 0, 0.45)'}} onClick={closeBookModal}>
+    <div className="bg-gradient-to-b from-amber-50 to-white rounded-3xl p-6 max-w-md w-full shadow-2xl relative border-2 border-amber-200 max-h-[85vh] overflow-y-auto" style={{scrollbarWidth: 'thin', scrollbarColor: '#D97706 #FEF3C7'}} onClick={(e) => e.stopPropagation()}>
+      <button onClick={closeBookModal} className="absolute top-3 right-3 text-gray-400 hover:text-gray-600 z-10 bg-white rounded-full p-1 hover:bg-gray-100" aria-label="Close">
+        <X size={22} />
+      </button>
 
+      <div className="text-center mb-4">
+        <a href="https://www.amazon.com/dp/B0HMXFNYNK" target="_blank" rel="noopener noreferrer">
+  <img src="/book-cover.jpg" alt="From Awakening to Abundance book cover" className="mx-auto mb-3 w-32 rounded-lg shadow-lg border border-amber-200 hover:opacity-90 transition-opacity" />
+</a>
+        <h2 className="text-2xl font-bold text-amber-800" style={{fontFamily: 'Georgia, serif'}}>From Awakening to Abundance</h2>
+        <p className="text-amber-600 text-sm mt-1">by Laurie Hess</p>
+      </div>
+
+      <p className="text-amber-800 text-sm text-center leading-relaxed mb-4" style={{fontFamily: 'Georgia, serif'}}>
+        Lots of ideas for getting your money organized!
+      </p>
+
+      <div className="grid grid-cols-3 gap-2 mb-4">
+        <div className="bg-gradient-to-br from-amber-100 to-yellow-100 rounded-xl p-2 border-2 border-amber-300 text-center">
+          <p className="text-amber-800 font-bold text-xs">Kindle</p>
+          <p className="text-amber-700 font-bold text-lg">$1.99</p>
+        </div>
+        <div className="bg-gradient-to-br from-purple-100 to-violet-100 rounded-xl p-2 border-2 border-purple-300 text-center">
+          <p className="text-purple-800 font-bold text-xs">Paperback</p>
+          <p className="text-purple-700 font-bold text-lg">$16.99</p>
+        </div>
+        <div className="bg-gradient-to-br from-amber-100 to-yellow-100 rounded-xl p-2 border-2 border-amber-300 text-center">
+          <p className="text-amber-800 font-bold text-xs">Hardcover</p>
+          <p className="text-amber-700 font-bold text-lg">$24.99</p>
+        </div>
+      </div>
+
+      <div className="space-y-2">
+        <a href="https://www.amazon.com/dp/B0HMXFNYNK" target="_blank" rel="noopener noreferrer" className="block text-center bg-gradient-to-r from-amber-500 to-orange-500 text-white font-bold text-sm px-4 py-3 rounded-xl shadow-md hover:opacity-90 transition-opacity">
+          Amazon
+        </a>
+        <a href="https://www.barnesandnoble.com/w/from-awakening-to-abundance-laurie-hess/1151737580?ean=9798996730117" target="_blank" rel="noopener noreferrer" className="block text-center bg-gradient-to-r from-purple-100 to-violet-100 text-purple-800 font-bold text-sm px-4 py-3 rounded-xl border-2 border-purple-300 hover:border-purple-500 transition-all">
+          Barnes &amp; Noble
+        </a>
+      </div>
+
+      <div className="text-center mt-4">
+        <button onClick={closeBookModal} className="text-amber-600 text-xs underline hover:text-amber-800">Maybe later</button>
+      </div>
+    </div>
+  </div>
+)}
 {showGameModal && (
   <div className="fixed inset-0 flex items-center justify-center z-50 p-4" style={{backgroundColor: 'rgba(120, 60, 0, 0.45)'}} onClick={() => setShowGameModal(false)}>
     <div className="bg-gradient-to-b from-amber-50 to-white rounded-3xl p-6 max-w-md w-full shadow-2xl relative border-2 border-amber-200 max-h-[85vh] overflow-y-auto" onClick={(e) => e.stopPropagation()}>
@@ -1539,6 +1612,18 @@ const copyToClipboard = async (text) => {
             <p className="text-purple-600 text-xs">See what's coming up!</p>
           </div>
         </button>
+
+{/* Book */}
+<button
+  onClick={() => { setShowGameModal(false); setShowBookModal(true); }}
+  className="w-full flex items-center gap-3 bg-gradient-to-r from-amber-100 to-yellow-100 rounded-xl p-3 border-2 border-amber-300 hover:border-amber-500 hover:shadow-md transition-all"
+>
+  <span className="text-2xl">📖</span>
+  <div className="text-left">
+    <p className="font-bold text-amber-800 text-sm">From Awakening to Abundance</p>
+    <p className="text-amber-600 text-xs">Kindle just $1.99 on Amazon</p>
+  </div>
+</button>
 
         {/* Scrapbook */}
 <button

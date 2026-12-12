@@ -6254,6 +6254,54 @@ const puzzles = [
     ],
     funFact: "There are just two days, 172,800 seconds, left in the year. Observances often highlight wrapping up charitable donations, using remaining Flexible Savings Account funds, and checking off personal goals before December 31. ⏰",
   },
+
+    // =============================================
+  // INDEX 396 - Shows December 30, 2026 at 7 PM
+  // =============================================
+  {
+    category: "Resolution Planning",
+    puzzleNumber: 475,
+    words: [
+      { word: "YEAR", hint: "Twelve months and a fresh start", revealedIndex: 0 },
+      { word: "GOALS", hint: "Targets you set to achieve", revealedIndex: 2 },
+      { word: "GROWTH", hint: "Improvement over time", revealedIndex: 3 },
+      { word: "PERSONAL", hint: "Just for you, as in ___ development", revealedIndex: 0 },
+      { word: "FINANCES", hint: "Money matters, the top 2027 resolution", revealedIndex: 4 },
+    ],
+    funFact: "In a late-2026 Forbes Health Survey looking ahead to 2027, improving finances topped the list for U.S. adults (28%), closely followed by losing weight (24%), getting better sleep (24%), improving mental health (20%), and fitness (19%). 🎯",
+  },
+
+  // =============================================
+  // INDEX 397 - Shows December 31, 2026 at 7 PM
+  // =============================================
+  {
+    category: "New Year's Eve",
+    puzzleNumber: 476,
+    words: [
+      { word: "TIME", hint: "Counting down the last moments", revealedIndex: 0 },
+      { word: "PARTY", hint: "Celebration with friends", revealedIndex: 2 },
+      { word: "BUBBLY", hint: "Sparkling toast drink", revealedIndex: 3 },
+      { word: "CONFETTI", hint: "Tiny paper pieces that rain down", revealedIndex: 0 },
+      { word: "MIDNIGHT", hint: "When the ball drops", revealedIndex: 4 },
+    ],
+    funFact: "While 'Auld Lang Syne' was sung in the 1800s, bandleader Guy Lombardo made it a staple by playing it on a live radio broadcast at midnight on December 31, 1929. 🎆",
+  },
+
+  // =============================================
+  // INDEX 398 - Shows January 1, 2027 at 7 PM
+  // =============================================
+  {
+    category: "New Year's Day",
+    puzzleNumber: 477,
+    words: [
+      { word: "AULD", hint: "___ Lang Syne", revealedIndex: 0 },
+      { word: "TOAST", hint: "Raise a glass and say cheers", revealedIndex: 2 },
+      { word: "SPORTS", hint: "Bowl games fill the TV today", revealedIndex: 3 },
+      { word: "RESOLVE", hint: "Firm decision to change something", revealedIndex: 0 },
+      { word: "STREAMER", hint: "Long paper party decoration", revealedIndex: 4 },
+    ],
+    funFact: "The very first Rose Bowl football game on January 1, 1902, was such a lopsided blowout that organizers canceled football for 14 years and replaced it with Roman-style chariot races. And another New Year's Day first: Letter Griddle launched January 1, 2026! Thank you, players, for making this a fun adventure! 🥞🎉",
+  },
 ];
 
 // ===========================================

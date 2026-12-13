@@ -1521,7 +1521,7 @@ const copyToClipboard = async (text) => {
         <h2 className="text-2xl font-bold text-amber-800" style={{fontFamily: 'Georgia, serif'}}>From Awakening to Abundance</h2>
         <p className="text-amber-600 text-sm mt-1">by Laurie Hess</p>
       </div>
-<p className="text-sm italic text-amber-800 text-center mt-2 px-2">&ldquo;It helps the reader to focus on spending with intention.&rdquo;<span className="block not-italic text-xs text-amber-600 mt-0.5">&mdash; Amazon Customer, Paperback Edition</span></p>
+<p className="text-sm italic text-amber-800 text-center mt-2 px-2">&ldquo;It is not just a book but a workbook as well.&rdquo;<span className="block not-italic text-xs text-amber-600 mt-0.5">&mdash; Amazon Customer, Paperback Edition</span></p>
      <p className="mt-3 text-amber-700 text-xs font-semibold text-center mb-4" style={{fontFamily: 'Georgia, serif'}}>
   Available in Kindle, Paperback &amp; Hardcover.
 </p>

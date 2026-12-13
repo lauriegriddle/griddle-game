@@ -1584,7 +1584,7 @@ const copyToClipboard = async (text) => {
   <img src="/book-cover.jpg" alt="" className="w-8 h-11 object-cover rounded shadow-sm border border-amber-300 flex-shrink-0" />
   <div className="text-left">
     <p className="font-bold text-amber-800 text-sm">From Awakening to Abundance</p>
-    <p className="text-amber-600 text-xs">Kindle just $1.99 on Amazon</p>
+    <p className="text-amber-600 text-xs">Barnes & Noble and Amazon</p>
   </div>
 </button>
 

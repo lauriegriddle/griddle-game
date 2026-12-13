@@ -912,7 +912,7 @@ const copyToClipboard = async (text) => {
 >
   <span className="text-sm font-semibold hidden sm:inline underline decoration-amber-500" style={{fontFamily: 'Georgia, serif'}}>← Letter Griddle</span>
 </a>
-<a href="/archive" className="text-amber-700 hover:text-amber-900 transition-colors ml-2" title="Puzzle Archive"><span className="text-sm font-semibold hidden sm:inline" style={{fontFamily: 'Georgia, serif'}}>🗂️ Archive</span></a>
+<a href="/archive" className="text-amber-700 hover:text-amber-900 transition-colors ml-2" title="Puzzle Archive"><span className="text-sm font-semibold hidden sm:inline" style={{fontFamily: 'Georgia, serif'}}>🧩 Archive</span></a>
           <h1 className="text-lg md:text-xl font-bold text-amber-800" style={{fontFamily: 'Georgia, serif'}}>
             Welcome back for Today's Special
           </h1>
@@ -1952,7 +1952,7 @@ More games: lettergriddle.com`}
           🥞 Visit Letter Griddle Home
         </a>
         <a href="/archive" className="hover:text-amber-600 underline font-semibold">
-            🗂️ Puzzle Archive
+            🧩 Puzzle Archive
           </a>
       </div> 
  <div className="flex items-center justify-center gap-4 mb-3 flex-wrap"><a href="https://dles.gg/game/letter-griddle?ref=owners-badge" target="_blank" rel="noopener noreferrer"><img src={"https://dles.gg/api/button/?game=letter-griddle&type=rate-us&radius=12"} alt="Rate on DLES.gg" width="200" /></a><a href="https://playlin.io/game/letter-griddle/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.playlin.io/creators/featured-dark.svg" alt="Featured on Playlin" width="200" /></a></div>     

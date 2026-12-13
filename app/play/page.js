@@ -1522,24 +1522,9 @@ const copyToClipboard = async (text) => {
         <p className="text-amber-600 text-sm mt-1">by Laurie Hess</p>
       </div>
 
-      <p className="text-amber-800 text-sm text-center leading-relaxed mb-4" style={{fontFamily: 'Georgia, serif'}}>
-        Lots of ideas for getting your money organized!
-      </p>
-
-      <div className="grid grid-cols-3 gap-2 mb-4">
-        <div className="bg-gradient-to-br from-amber-100 to-yellow-100 rounded-xl p-2 border-2 border-amber-300 text-center">
-          <p className="text-amber-800 font-bold text-xs">Kindle</p>
-          <p className="text-amber-700 font-bold text-lg">$6.99</p>
-        </div>
-        <div className="bg-gradient-to-br from-purple-100 to-violet-100 rounded-xl p-2 border-2 border-purple-300 text-center">
-          <p className="text-purple-800 font-bold text-xs">Paperback</p>
-          <p className="text-purple-700 font-bold text-lg">$16.99</p>
-        </div>
-        <div className="bg-gradient-to-br from-amber-100 to-yellow-100 rounded-xl p-2 border-2 border-amber-300 text-center">
-          <p className="text-amber-800 font-bold text-xs">Hardcover</p>
-          <p className="text-amber-700 font-bold text-lg">$24.99</p>
-        </div>
-      </div>
+     <p className="text-amber-700 text-xs font-semibold text-center mb-4" style={{fontFamily: 'Georgia, serif'}}>
+  Available in Kindle, Paperback &amp; Hardcover.
+</p>
 
       <div className="space-y-2">
         <a href="https://www.amazon.com/dp/B0HMXFNYNK" target="_blank" rel="noopener noreferrer" className="block text-center bg-gradient-to-r from-amber-500 to-orange-500 text-white font-bold text-sm px-4 py-3 rounded-xl shadow-md hover:opacity-90 transition-opacity">
@@ -1584,7 +1569,7 @@ const copyToClipboard = async (text) => {
   <img src="/book-cover.jpg" alt="" className="w-8 h-11 object-cover rounded shadow-sm border border-amber-300 flex-shrink-0" />
   <div className="text-left">
     <p className="font-bold text-amber-800 text-sm">From Awakening to Abundance</p>
-    <p className="text-amber-600 text-xs">Click to go to Amazon</p>
+    <p className="text-amber-600 text-xs">Available in Kindle, Paperback, and Hardcover Editions</p>
   </div>
 </button>
 

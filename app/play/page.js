@@ -1529,7 +1529,7 @@ const copyToClipboard = async (text) => {
       <div className="grid grid-cols-3 gap-2 mb-4">
         <div className="bg-gradient-to-br from-amber-100 to-yellow-100 rounded-xl p-2 border-2 border-amber-300 text-center">
           <p className="text-amber-800 font-bold text-xs">Kindle</p>
-          <p className="text-amber-700 font-bold text-lg">$1.99</p>
+          <p className="text-amber-700 font-bold text-lg">$6.99</p>
         </div>
         <div className="bg-gradient-to-br from-purple-100 to-violet-100 rounded-xl p-2 border-2 border-purple-300 text-center">
           <p className="text-purple-800 font-bold text-xs">Paperback</p>
@@ -1584,7 +1584,7 @@ const copyToClipboard = async (text) => {
   <img src="/book-cover.jpg" alt="" className="w-8 h-11 object-cover rounded shadow-sm border border-amber-300 flex-shrink-0" />
   <div className="text-left">
     <p className="font-bold text-amber-800 text-sm">From Awakening to Abundance</p>
-    <p className="text-amber-600 text-xs">Barnes & Noble and Amazon</p>
+    <p className="text-amber-600 text-xs">Click to go to Amazon</p>
   </div>
 </button>
 

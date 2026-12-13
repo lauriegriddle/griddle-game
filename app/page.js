@@ -873,12 +873,12 @@ export default function Home() {
             className="px-6 py-2 text-white rounded-full text-sm font-semibold hover:opacity-90 transition-colors shadow-md"
             style={{ background: 'linear-gradient(135deg, #F59E0B 0%, #D97706 50%, #92400E 100%)', fontFamily: 'Georgia, serif' }}
           >
-            🗂️ Puzzle Archive →
+            🧩 Puzzle Archive →
           </button>
         </div>
       </header>
 
-      <div style={{textAlign:'center',padding:'8px',fontFamily:'Georgia, serif',color:'#92400E',fontSize:'14px'}}>📖 Now available · <em style={{color:'#6B6BB5'}}>From Awakening to Abundance</em> in hardcover, paperback, and Kindle · <a href="https://www.amazon.com/dp/B0HMXFNYNK" target="_blank" rel="noopener noreferrer" style={{color:'#6B6BB5', textDecoration:'underline'}}>Find it on Amazon</a> · Preview at <a href="https://LaurieHess.com" target="_blank" rel="noopener noreferrer" style={{color:'#92400E', textDecoration:'underline'}}>lauriehess.com</a></div>
+      <div style={{textAlign:'center',padding:'8px',fontFamily:'Georgia, serif',color:'#92400E',fontSize:'14px'}}><a href="https://www.amazon.com/dp/B0HMXFNYNK" target="_blank" rel="noopener noreferrer"><img src="/book-cover.jpg" alt="From Awakening to Abundance" style={{display:'inline-block',height:'36px',width:'auto',verticalAlign:'middle',marginRight:'8px',borderRadius:'3px',boxShadow:'0 1px 3px rgba(0,0,0,0.3)'}} /></a> Now available · <em style={{color:'#6B6BB5'}}>From Awakening to Abundance</em> in hardcover, paperback, and Kindle · <a href="https://www.amazon.com/dp/B0HMXFNYNK" target="_blank" rel="noopener noreferrer" style={{color:'#6B6BB5', textDecoration:'underline'}}>Find it on Amazon</a></div>
       <main className="max-w-6xl mx-auto px-4 pb-12">
 
         

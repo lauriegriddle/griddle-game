@@ -1,6 +1,7 @@
 import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 import './globals.css'
+import Snowfall from './Snowfall';
 
 export const metadata = {
   title: 'Letter Griddle Game - Daily Word Puzzle Game 🥞',
@@ -19,6 +20,7 @@ export default function RootLayout({ children }) {
         <link rel="manifest" href="/manifest.json" />
       </head>
       <body>
+        <Snowfall />
         {children}
         <Analytics />
         <SpeedInsights />

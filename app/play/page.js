@@ -1545,7 +1545,8 @@ const copyToClipboard = async (text) => {
             </a>
             <h2 className="text-2xl font-bold text-amber-800" style={{fontFamily: 'Georgia, serif'}}>Begin with Gratitude</h2>
           </div>
-          <p className="mt-3 text-amber-700 text-sm font-semibold text-center mb-4" style={{fontFamily: 'Georgia, serif'}}>Two ways to express gratitude, now on Amazon.</p>
+          <p className="mt-3 text-amber-700 text-sm font-semibold text-center mb-1" style={{fontFamily: 'Georgia, serif'}}>Two ways to express gratitude, now on Amazon.</p>
+          <p className="text-amber-700 text-xs text-center mb-4 px-2 italic text-balance" style={{fontFamily: 'Georgia, serif'}}>Each includes lined space for writing and unlined space for sketching and creativity.</p>
           <div className="space-y-2">
             <a href="https://www.amazon.com/dp/B0HWWYKQQV" target="_blank" rel="noopener noreferrer" className="block text-center bg-gradient-to-r from-amber-500 to-orange-500 text-white font-bold text-sm px-4 py-3 rounded-xl shadow-md hover:opacity-90 transition-opacity">Guided Journal on Amazon</a>
             <a href="https://www.amazon.com/dp/B0HVMH1CHK" target="_blank" rel="noopener noreferrer" className="block text-center bg-gradient-to-r from-purple-100 to-violet-100 text-purple-800 font-bold text-sm px-4 py-3 rounded-xl border-2 border-purple-300 hover:border-purple-500 transition-all">Notebook on Amazon</a>

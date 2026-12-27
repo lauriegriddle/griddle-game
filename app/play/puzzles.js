@@ -6302,6 +6302,111 @@ const puzzles = [
     ],
     funFact: "The very first Rose Bowl football game on January 1, 1902, was such a lopsided blowout that organizers canceled football for 14 years and replaced it with Roman-style chariot races. And another New Year's Day first: Letter Griddle launched January 1, 2026! Thank you, players, for making this a fun adventure! 🥞🎉",
   },
+
+    // January 2, 2027
+  {
+    category: "Buffet 🍽️",
+    puzzleNumber: 478,
+    words: [
+      { word: "DINE", hint: "To eat a meal, often somewhere nice", revealedIndex: 0 },
+      { word: "BINGE", hint: "To do something, like watching shows or eating, far too much at once", revealedIndex: 2 },
+      { word: "CHOICE", hint: "What a long table of dishes gives you plenty of", revealedIndex: 3 },
+      { word: "BANQUET", hint: "A large, formal feast", revealedIndex: 0 },
+      { word: "APPETITE", hint: "The hunger you bring to the table", revealedIndex: 4 }
+    ],
+    funFact: "In 18th-century France, a buffet was strictly the piece of furniture used to hold silver and plates, not the meal itself."
+  },
+  // January 3, 2027
+  {
+    category: "ZZZZZ 😴",
+    puzzleNumber: 479,
+    words: [
+      { word: "CALM", hint: "Peaceful and relaxed", revealedIndex: 0 },
+      { word: "COUCH", hint: "Where a lazy Sunday afternoon often happens", revealedIndex: 2 },
+      { word: "CATNAP", hint: "A short, light sleep during the day", revealedIndex: 3 },
+      { word: "FATIGUE", hint: "Extreme tiredness", revealedIndex: 0 },
+      { word: "DOWNTIME", hint: "Time set aside to rest and do nothing in particular", revealedIndex: 4 }
+    ],
+    funFact: "Sea otters hold hands while floating on their backs to keep from drifting apart during a nap."
+  },
+  // January 4, 2027
+  {
+    category: "Nieces and Nephews 💛",
+    puzzleNumber: 480,
+    words: [
+      { word: "NEPH", hint: "Modern slang, short for a sibling's son", revealedIndex: 0 },
+      { word: "VISIT", hint: "What you do when you drop by to see family", revealedIndex: 2 },
+      { word: "AUNTIE", hint: "Your parent's sister, with a sweet nickname", revealedIndex: 0 },
+      { word: "HOLIDAY", hint: "A time when the whole family gathers", revealedIndex: 3 },
+      { word: "BIRTHDAY", hint: "The day you get cake and presents from your favorite aunt or uncle", revealedIndex: 5 }
+    ],
+    funFact: "Donald Duck's mischievous triplet nephews are named Huey, Dewey, and Louie. Daisy Duck has matching triplet nieces named April, May, and June."
+  },
+  // January 5, 2027
+  {
+    category: "Birdwatching 🔭",
+    puzzleNumber: 481,
+    words: [
+      { word: "CALL", hint: "The sound a bird makes to say hello or sound an alarm", revealedIndex: 0 },
+      { word: "MIMIC", hint: "To copy a sound or movement exactly", revealedIndex: 3 },
+      { word: "FEEDER", hint: "A backyard gadget filled with seed to attract visitors", revealedIndex: 0 },
+      { word: "HABITAT", hint: "The natural home where a creature lives", revealedIndex: 3 },
+      { word: "SONGBIRD", hint: "A feathered singer, like a robin or a wren", revealedIndex: 4 }
+    ],
+    funFact: "Birdwatchers often make a loud \"pish-pish-pish\" sound to mimic small birds' alarm calls, which tricks curious songbirds into popping out of dense bushes to investigate."
+  },
+  // January 6, 2027
+  {
+    category: "Shortbread 🍪",
+    puzzleNumber: 482,
+    words: [
+      { word: "BAKE", hint: "To cook in the oven", revealedIndex: 0 },
+      { word: "WAFER", hint: "A thin, crisp cookie or biscuit", revealedIndex: 2 },
+      { word: "GOLDEN", hint: "The color you want on the edges of a good cookie", revealedIndex: 3 },
+      { word: "CRUMBLY", hint: "Tender and likely to fall apart into little pieces", revealedIndex: 0 },
+      { word: "SCOTTISH", hint: "From the country where this buttery treat began", revealedIndex: 4 }
+    ],
+    funFact: "In parts of Scotland, a decorated shortbread cake was traditionally broken over a new bride's head for good luck as she entered her new home for the first time."
+  },
+  // January 7, 2027
+  {
+    category: "Bobbleheads 🏆",
+    puzzleNumber: 483,
+    words: [
+      { word: "DOLL", hint: "A toy figure shaped like a person", revealedIndex: 0 },
+      { word: "PROMO", hint: "A giveaway at a ball game, short for promotion", revealedIndex: 2 },
+      { word: "SPRING", hint: "The coiled piece that makes the head wobble", revealedIndex: 0 },
+      { word: "REPLICA", hint: "A close copy of the real thing", revealedIndex: 3 },
+      { word: "SOUVENIR", hint: "A keepsake you bring home from a trip or a game", revealedIndex: 4 }
+    ],
+    funFact: "In 1964, a set of Beatles bobbleheads became one of the most popular non-sports bobblehead collectibles of all time."
+  },
+  // January 8, 2027
+  {
+    category: "Argyle 🧦",
+    puzzleNumber: 484,
+    words: [
+      { word: "KNIT", hint: "To make fabric by looping yarn with needles", revealedIndex: 0 },
+      { word: "PLAID", hint: "Crisscrossing stripes, a cousin of this pattern", revealedIndex: 2 },
+      { word: "PREPPY", hint: "A classic, polished school-days style", revealedIndex: 3 },
+      { word: "DIAMOND", hint: "The repeating shape in this pattern", revealedIndex: 0 },
+      { word: "CARDIGAN", hint: "A buttoned sweater, often worn over a collared shirt", revealedIndex: 4 }
+    ],
+    funFact: "The pattern comes from the tartan of Clan Campbell of Argyll in western Scotland, dating back to the 17th century."
+  },
+  // January 9, 2027
+  {
+    category: "Apricot 🍑",
+    puzzleNumber: 485,
+    words: [
+      { word: "TREE", hint: "Where this orange fruit grows", revealedIndex: 0 },
+      { word: "DRIED", hint: "How this fruit is often sold in snack packs", revealedIndex: 2 },
+      { word: "NECTAR", hint: "A sweet, thick juice made from this fruit", revealedIndex: 3 },
+      { word: "VITAMIN", hint: "This fruit is rich in the A kind", revealedIndex: 0 },
+      { word: "PRESERVE", hint: "A jam-like spread, spooned onto toast or scones", revealedIndex: 4 }
+    ],
+    funFact: "Inside the hard inner stone of an apricot is an edible kernel that looks just like a tiny almond and is used to flavor amaretto liqueur and some marzipan."
+  }
 ];
 
 // ===========================================

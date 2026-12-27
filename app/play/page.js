@@ -140,7 +140,7 @@ const [showGameModal, setShowGameModal] = useState(false);
     try {
       const today = getTodayKey();
       const START = '2026-12-12';
-      const END = '2027-01-03';
+      const END = '2027-01-31';
       if (today < START || today > END) return;
       if (localStorage.getItem('griddleBookPopupLastShown') === today) return;
     } catch (e) { return; }
@@ -1514,26 +1514,37 @@ const copyToClipboard = async (text) => {
         <X size={22} />
       </button>
 
-      <div className="text-center mb-4">
-        <a href="https://www.amazon.com/dp/B0HMXFNYNK" target="_blank" rel="noopener noreferrer">
-  <img src="/book-cover.jpg" alt="From Awakening to Abundance book cover" className="mx-auto mb-3 w-32 rounded-lg shadow-lg border border-amber-200 hover:opacity-90 transition-opacity" />
-</a>
-        <h2 className="text-2xl font-bold text-amber-800" style={{fontFamily: 'Georgia, serif'}}>From Awakening to Abundance</h2>
-        <p className="text-amber-600 text-sm mt-1">by Laurie Hess</p>
-      </div>
-<p className="text-sm italic text-amber-800 text-center mt-2 px-2">&ldquo;It is not just a book but a workbook as well.&rdquo;<span className="block not-italic text-xs text-amber-600 mt-0.5">&mdash; Amazon Customer, Paperback Edition</span></p>
-     <p className="mt-3 text-amber-700 text-xs font-semibold text-center mb-4" style={{fontFamily: 'Georgia, serif'}}>
-  Available in Kindle, Paperback &amp; Hardcover.
-</p>
-
-      <div className="space-y-2">
-        <a href="https://www.amazon.com/dp/B0HMXFNYNK" target="_blank" rel="noopener noreferrer" className="block text-center bg-gradient-to-r from-amber-500 to-orange-500 text-white font-bold text-sm px-4 py-3 rounded-xl shadow-md hover:opacity-90 transition-opacity">
-          Amazon
-        </a>
-        <a href="https://www.barnesandnoble.com/w/from-awakening-to-abundance-laurie-hess/1151737580?ean=9798996730117" target="_blank" rel="noopener noreferrer" className="block text-center bg-gradient-to-r from-purple-100 to-violet-100 text-purple-800 font-bold text-sm px-4 py-3 rounded-xl border-2 border-purple-300 hover:border-purple-500 transition-all">
-          Barnes &amp; Noble
-        </a>
-      </div>
+      {getTodayKey() < '2026-12-27' ? (
+        <>
+          <div className="text-center mb-4">
+            <a href="https://www.amazon.com/dp/B0HMXFNYNK" target="_blank" rel="noopener noreferrer">
+              <img src="/book-cover.jpg" alt="From Awakening to Abundance book cover" className="mx-auto mb-3 w-32 rounded-lg shadow-lg border border-amber-200 hover:opacity-90 transition-opacity" />
+            </a>
+            <h2 className="text-2xl font-bold text-amber-800" style={{fontFamily: 'Georgia, serif'}}>From Awakening to Abundance</h2>
+            <p className="text-amber-600 text-sm mt-1">by Laurie Hess</p>
+          </div>
+          <p className="text-sm italic text-amber-800 text-center mt-2 px-2">&ldquo;It is not just a book but a workbook as well.&rdquo;<span className="block not-italic text-xs text-amber-600 mt-0.5">&mdash; Amazon Customer, Paperback Edition</span></p>
+          <p className="mt-3 text-amber-700 text-xs font-semibold text-center mb-4" style={{fontFamily: 'Georgia, serif'}}>Available in Kindle, Paperback &amp; Hardcover.</p>
+          <div className="space-y-2">
+            <a href="https://www.amazon.com/dp/B0HMXFNYNK" target="_blank" rel="noopener noreferrer" className="block text-center bg-gradient-to-r from-amber-500 to-orange-500 text-white font-bold text-sm px-4 py-3 rounded-xl shadow-md hover:opacity-90 transition-opacity">Amazon</a>
+            <a href="https://www.barnesandnoble.com/w/from-awakening-to-abundance-laurie-hess/1151737580?ean=9798996730117" target="_blank" rel="noopener noreferrer" className="block text-center bg-gradient-to-r from-purple-100 to-violet-100 text-purple-800 font-bold text-sm px-4 py-3 rounded-xl border-2 border-purple-300 hover:border-purple-500 transition-all">Barnes &amp; Noble</a>
+          </div>
+        </>
+      ) : (
+        <>
+          <div className="text-center mb-4">
+            <a href="PASTE_JOURNAL_LINK_HERE" target="_blank" rel="noopener noreferrer">
+              <img src="/gratitude-journal-cover.png" alt="Grateful: Begin with Gratitude Journal cover" className="mx-auto mb-3 w-32 rounded-lg shadow-lg border border-amber-200 hover:opacity-90 transition-opacity" />
+            </a>
+            <h2 className="text-2xl font-bold text-amber-800" style={{fontFamily: 'Georgia, serif'}}>Begin with Gratitude</h2>
+          </div>
+          <p className="mt-3 text-amber-700 text-sm font-semibold text-center mb-4" style={{fontFamily: 'Georgia, serif'}}>Two ways to express gratitude, now on Amazon.</p>
+          <div className="space-y-2">
+            <a href="https://www.amazon.com/dp/B0HWWYKQQV" target="_blank" rel="noopener noreferrer" className="block text-center bg-gradient-to-r from-amber-500 to-orange-500 text-white font-bold text-sm px-4 py-3 rounded-xl shadow-md hover:opacity-90 transition-opacity">Guided Journal on Amazon</a>
+            <a href="https://www.amazon.com/dp/B0HVMH1CHK" target="_blank" rel="noopener noreferrer" className="block text-center bg-gradient-to-r from-purple-100 to-violet-100 text-purple-800 font-bold text-sm px-4 py-3 rounded-xl border-2 border-purple-300 hover:border-purple-500 transition-all">Notebook on Amazon</a>
+          </div>
+        </>
+      )}
 
       <div className="text-center mt-4">
         <button onClick={closeBookModal} className="text-amber-600 text-xs underline hover:text-amber-800">Maybe later</button>

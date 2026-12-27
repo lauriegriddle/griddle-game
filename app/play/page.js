@@ -136,6 +136,13 @@ const [showGameModal, setShowGameModal] = useState(false);
   };
 
   useEffect(() => {
+    const preloadGratitude = new Image();
+    preloadGratitude.src = '/gratitude-journal-cover.png';
+    const preloadBook = new Image();
+    preloadBook.src = '/book-cover.jpg';
+  }, []);
+  
+  useEffect(() => {
     if (!allComplete) return;
     try {
       const today = getTodayKey();

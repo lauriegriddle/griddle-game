@@ -10,7 +10,7 @@ const TURN_OFF_ON = new Date('2027-01-07T00:00:00-05:00'); // stops by itself
 
 const THEMES = {
     christmas: {
-    shapes: ['❄', '❅', '❆', '❄', '❅', '❆', '❄', '❅', '🎄', '🎁'],
+    shapes: ['❄', '❅', '❆', '❄', '❅', '❆', '❄', '❅'],
     colors: ['#60a5fa', '#93c5fd', '#3b82f6'],
   },
   winter: {

@@ -1540,7 +1540,7 @@ const copyToClipboard = async (text) => {
       ) : (
         <>
           <div className="text-center mb-4">
-            <a href="PASTE_JOURNAL_LINK_HERE" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.amazon.com/dp/B0HWWYKQQV" target="_blank" rel="noopener noreferrer">
               <img src="/gratitude-journal-cover.png" alt="Grateful: Begin with Gratitude Journal cover" className="mx-auto mb-3 w-32 rounded-lg shadow-lg border border-amber-200 hover:opacity-90 transition-opacity" />
             </a>
             <h2 className="text-2xl font-bold text-amber-800" style={{fontFamily: 'Georgia, serif'}}>Begin with Gratitude</h2>

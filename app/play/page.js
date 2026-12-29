@@ -1585,10 +1585,10 @@ const copyToClipboard = async (text) => {
   onClick={() => { setShowGameModal(false); setShowBookModal(true); }}
   className="w-full flex items-center gap-3 bg-gradient-to-r from-amber-100 to-yellow-100 rounded-xl p-3 border-2 border-amber-300 hover:border-amber-500 hover:shadow-md transition-all"
 >
-  <img src="/book-cover.jpg" alt="" className="w-8 h-11 object-cover rounded shadow-sm border border-amber-300 flex-shrink-0" />
+  <img src={getTodayKey() < '2026-12-27' ? "/book-cover.jpg" : "/gratitude-journal-cover.png"} alt="" className="w-8 h-11 object-cover rounded shadow-sm border border-amber-300 flex-shrink-0" />
   <div className="text-left">
-    <p className="font-bold text-amber-800 text-sm">From Awakening to Abundance</p>
-    <p className="text-amber-600 text-xs">Available in Kindle, Paperback, and Hardcover.</p>
+    <p className="font-bold text-amber-800 text-sm">{getTodayKey() < '2026-12-27' ? 'From Awakening to Abundance' : 'Begin with Gratitude'}</p>
+    <p className="text-amber-600 text-xs">{getTodayKey() < '2026-12-27' ? 'Available in Kindle, Paperback, and Hardcover.' : 'Journal and notebook, now on Amazon.'}</p>
   </div>
 </button>
 

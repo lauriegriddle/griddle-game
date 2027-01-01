@@ -14,7 +14,44 @@ import { X, HelpCircle, BarChart3 } from 'lucide-react';
 // From Letter Griddle puzzles #409-438 (Oct-Nov 2026 batch)
 // =============================================
 
+// Mini puzzles drawn from existing Letter Griddle 5-letter words
+// =============================================
+// ACTIVE MINI PUZZLES - 22 fresh words
+// From Letter Griddle puzzles #439-462, #472, #473, #477 (TOAST = New Year's Day, drops Jan 1) (Nov 2026 - Jan 1, 2027)
+// =============================================
+
 const miniPuzzles = [
+  { word: "TOAST", category: "New Year's Day", hint: "Raise a glass and say cheers" },
+  { word: "SKILL", category: "Unique Talent", hint: "Ability gained through practice" },
+  { word: "FLAIR", category: "Unique Talent", hint: "A stylish, natural knack" },
+  { word: "SHRUG", category: "Blasé", hint: "____ off" },
+  { word: "CROWD", category: "Black Friday", hint: "Big group of shoppers" },
+  { word: "STALE", category: "French Toast", hint: "Day-old bread works best" },
+  { word: "SLICE", category: "Lemon Pie", hint: "One wedge of pie" },
+  { word: "APPLE", category: "Fritter", hint: "Popular fruit fritter" },
+  { word: "QUILT", category: "Handmade Gifts", hint: "Blanket stitched from fabric patches" },
+  { word: "SPIES", category: "Ninja", hint: "Covert operatives" },
+  { word: "TABLE", category: "Microwave", hint: "Turn___, the rotating plate" },
+  { word: "HELLO", category: "Letter Writing", hint: "Common opening greeting" },
+  { word: "VISIT", category: "Time Travel", hint: "Drop in on another era" },
+  { word: "PASTE", category: "Pastry", hint: "Almond ___ filling" },
+  { word: "FIFTY", category: "Nobel Prize", hint: "Years nominations are kept secret" },
+  { word: "RIDGE", category: "Mountains", hint: "Long, narrow crest" },
+  { word: "HOUSE", category: "Gingerbread", hint: "Candy-covered holiday home" },
+  { word: "BRAIN", category: "Violin", hint: "Playing uses motor and memory skills in the ___" },
+  { word: "DIXIE", category: "Alabama", hint: "Heart of ___" },
+  { word: "CHAOS", category: "Cat Herding", hint: "Total disorder" },
+  { word: "AMBER", category: "Maple Syrup", hint: "Golden-brown syrup color" },
+  { word: "PAPER", category: "Cut-Out Snowflakes", hint: "What you snip into a snowflake" },
+];
+
+/*
+// =============================================
+// BENCHED MINI PUZZLES (formerly active)
+// Uncomment and move above the closing ]; to restore
+// =============================================
+
+// --- Played Nov 18 2026 - Jan 2 2027 (45-word rotation) ---
   { word: "HAPPY", category: "New Year's Eve", hint: "Wish for the new year" },
   { word: "PLUSH", category: "Stuffed Animals", hint: "Soft fabric material" },
   { word: "EMAIL", category: "Internet", hint: "Electronic message" },
@@ -60,14 +97,18 @@ const miniPuzzles = [
   { word: "COINS", category: "Savings", hint: "Spare change you save" },
   { word: "GRADE", category: "Teachers", hint: "Score on an assignment" },
   { word: "LIKES", category: "Instagram", hint: "Tap to show appreciation for a post" },
-];
 
-/*
-// =============================================
-// BENCHED MINI PUZZLES (formerly active)
-// Uncomment and move above the closing ]; to restore
-// =============================================
+// --- Set aside earlier (removed from the 45-word rotation; do not reuse) ---
+  { word: "MOVIE", category: "Chucky", hint: "Child's Play film franchise" },
+  { word: "TRICK", category: "Halloween", hint: "___ or treat!" },
+  { word: "ADOPT", category: "Dogs and Cats", hint: "Give one a forever home" },
+  { word: "WITCH", category: "Black Cat", hint: "Superstitious witch's companion" },
+  { word: "FUZZY", category: "Stuffed Animals", hint: "Soft to the touch" },
+  { word: "LAYER", category: "Cake", hint: "Frosting is in between" },
+  { word: "FELIX", category: "Thanksgiving", hint: "___ the Cat, first giant parade balloon (1927)" },
+// Also set aside earlier, not reused: GHOUL (Halloween), KNIFE (Chucky)
 
+// --- Earlier benched words (v4 archive, unchanged) ---
   { word: "GRAVY", category: "Pot Pie", hint: "Rich savory sauce filling" },
   { word: "QUIET", category: "Good Neighbor", hint: "Respectful of others" },
   { word: "BIRCH", category: "Chewing Gum", hint: "Ancient tree bark variety" },
@@ -331,7 +372,7 @@ const getPuzzleInfo = () => {
   const anchorDate = new Date(2026, 2, 9, 19, 15, 0, 0); // March 9, 2026 // Month is 0-indexed, so 11 = December
   
   const daysSinceAnchor = Math.round((puzzleDate.getTime() - anchorDate.getTime()) / (1000 * 60 * 60 * 24));
-  const ROTATION_OFFSET = 18; // keeps today on PLUSH and tomorrow on EMAIL with 45 words
+  const ROTATION_OFFSET = 10; // keeps the new 22-word rotation starting with TOAST on Jan 1
 const puzzleIndex = (((daysSinceAnchor + ROTATION_OFFSET) % miniPuzzles.length) + miniPuzzles.length) % miniPuzzles.length;
   const puzzleNumber = Math.max(1, daysSinceAnchor + 1);
   

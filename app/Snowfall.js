@@ -4,8 +4,8 @@ import { useEffect, useState } from 'react';
 import { usePathname } from 'next/navigation';
 
 // ---- Easy settings ----
-const STYLE = 'christmas';   // 'christmas' or 'winter'
-const HOW_MANY = 60;         // fewer = calmer, more = snowier
+const STYLE = new Date() < new Date('2027-01-02T00:00:00-05:00') ? 'anniversary' : 'winter';
+const HOW_MANY = 80;         // fewer = calmer, more = snowier
 const TURN_OFF_ON = new Date('2027-01-07T00:00:00-05:00'); // stops by itself
 
 const THEMES = {
@@ -16,6 +16,10 @@ const THEMES = {
   winter: {
     shapes: ['❄', '❅', '❆', '●'],
     colors: ['#93c5fd', '#60a5fa', '#bfdbfe'],
+  },
+    anniversary: {
+    shapes: ['■', '●', '▲', '★', '■', '●', '▲', '★', '🎉', '🥞', '🎂'],
+    colors: ['#d97706', '#f59e0b', '#dc2626', '#7c3aed', '#2563eb', '#db2777'],
   },
 };
 
